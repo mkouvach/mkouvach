@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hola, soy Marcos 👋
 
-<!--
-**mkouvach/mkouvach** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniria en informática enfocado en desarrollo de software y base de datos. Me gusta construir soluciones prácticas para problemas reales y reforzar buenas bases técnicas.
 
-Here are some ideas to get you started:
+## 🚀 Proyectos destacados
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Sistema de Gestión de Ventas — Buena Pata](https://github.com/TU-USUARIO/sistema-gestion-ventas)**
+  Sistema para administrar ventas, stock y operaciones comerciales.
+- **[Tetris en C](https://github.com/TU-USUARIO/tetris-c)**
+  Implementación del clásico juego Tetris en C con manejo de lógica de tablero, colisiones y puntajes.
+- **[Sistema de Gestión de Expensas](https://github.com/TU-USUARIO/sistema-gestion-expensas)**
+  Base de datos relacional para la administración de consorcios, liquidación de expensas y reportes.
+
+## 📫 Contacto
+- LinkedIn: www.linkedin.com/in/marcos-kouvach-0b3873265
+- Email: mkouvach@gmail.com
