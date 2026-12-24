@@ -13,8 +13,11 @@ Herramientas: Git, GitHub, Code::Blocks, SQL Server Management Studio (SSMS)
 🚀 Proyectos destacados
 
 Sistema de Gestión de Ventas y Stock — Buena Pata Aplicación web full-stack con Next.js, TypeScript, Prisma y SQLite para gestionar ventas por unidad/peso, control de stock (Kardex), catálogo, proveedores e importación/exportación CSV.
+
 Sistema de Gestión de Expensas Base de datos relacional en SQL Server con carga masiva transaccional (CSV/JSON/TXT), control de roles y permisos, índices y reportes analíticos (PIVOT, CTEs, Window Functions y XML).
+
 Tetris en C Implementación del clásico Tetris en C con biblioteca gráfica GBT, máquina de estados, resoluciones CGA/VGA, paletas de color y persistencia binaria de puntajes.
+
 Procesador de Imágenes BMP en C Herramienta de consola en C para aplicar filtros y transformaciones sobre imágenes .bmp mediante manejo de archivos binarios y matrices dinámicas.
 
 ## 📫 Contacto
